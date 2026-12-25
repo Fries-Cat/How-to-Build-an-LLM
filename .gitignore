@@ -1,0 +1,16 @@
+/assets/
+/build/
+/out/
+.venv/
+__pycache__/
+*.py[cod]
+*.mp3
+*.mp4
+*.wav
+*.npy
+*.ttf
+*.otf
+.env*
+.DS_Store
+.vscode/
+.idea/
